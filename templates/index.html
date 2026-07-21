@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+
+{% block title %}Home - Portfolio Virgiawan{% endblock %}
+
+{% block content %}
+<section class="hero d-flex align-items-center">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <h1 class="display-4 fw-bold">Halo, Saya Virgiawan</h1>
+                <p class="lead">
+                    IT Support, Network Enthusiast, dan Cyber Security Learner
+                </p>
+                <p>
+                    Selamat datang di website portfolio pribadi saya.
+                </p>
+                <a href="/projects" class="btn btn-primary btn-lg">Lihat Project</a>
+                <button type="button" class="btn btn-outline-primary btn-lg"
+                        data-bs-toggle="modal" data-bs-target="#contactModal">Contact Me                                                  
+                </button>
+                <a href="{{ url_for('static', filename='assets/CV_Virgiawan.pdf') }}"
+   class="btn btn-outline-primary btn-lg"
+   download>
+    Download CV
+</a>
+            </div>
+
+            <div class="col-md-6 d-flex justify-content-center align-items-center">
+                <img src="{{ url_for('static', filename='assets/foto.png') }}" 
+                    alt="Foto Virgiawan" 
+                    class="img-fluid rounded-circle shadow"
+                    style="max-width: 250px;">
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Contact Modal -->
+<div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title fw-bold" id="contactModalLabel">
+                    Hubungi Saya
+                </h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+
+            <div class="modal-body text-center">
+                <p class="mb-4">
+                    Pilih cara yang ingin Anda gunakan untuk menghubungi saya.
+                </p>
+
+                <a href="https://wa.me/6281234567890" 
+                   class="btn btn-success btn-lg w-100 mb-3"
+                   target="_blank">
+                    📱 Hubungi via WhatsApp
+                </a>
+
+                <a href="mailto:emailanda@gmail.com" 
+                   class="btn btn-primary btn-lg w-100">
+                    ✉️ Kirim Email
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,71 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+/* Hero Section */
+.hero {
+    min-height: calc(100vh - 76px); /* 76px = perkiraan tinggi navbar */
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+}
+
+.hero img {
+    max-width: 250px;
+}
+
+/* Navbar */
+.navbar {
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+}
+
+/* Card Project */
+.card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Button */
+.btn-primary {
+    border-radius: 30px;
+    padding: 10px 25px;
+    font-weight: 600;
+}
+
+/* Footer */
+footer {
+    background: #212529;
+    margin-top: 0 !important;
+}
+
+footer p {
+    margin-bottom: 0;
+}
